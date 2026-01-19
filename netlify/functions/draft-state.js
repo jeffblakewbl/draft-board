@@ -1,4 +1,5 @@
-const { getStore } = require("@netlify/blobs");
+// v2 firestore (no blobs)
+const admin = require("firebase-admin");
 
 exports.handler = async (event) => {
   const draftId =
